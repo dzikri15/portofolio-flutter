@@ -95,9 +95,11 @@
 
 <p align="center">
   <img src="screenshots/navigasi.png" width="220" alt="Navigasi Sederhana"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="screenshots/navigasi_tap.png" width="220" alt="Navigasi Tap"/>
 </p>
 <p align="center">
-  <em>Grid kategori wisata dengan gradient unik per card</em>
+  <em>Grid kategori wisata dengan gradient unik per card &nbsp;&nbsp;&nbsp; Tap state untuk detail</em>
 </p>
 
 ---
@@ -215,6 +217,7 @@ screenshots/           # Screenshot semua halaman
 ├── user_input.png
 ├── dynamic_list.png
 ├── navigasi.png
+├── navigasi_tap.png
 ├── grid_view.png
 └── tentang_saya.png
 ```
